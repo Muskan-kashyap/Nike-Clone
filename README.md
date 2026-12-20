@@ -21,4 +21,4 @@ npm install
 npm run dev
 ```
 
-> ⚠️ Make sure you're on the `setup` branch — the `main` branch is not fully configured.
+
